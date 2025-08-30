@@ -1,0 +1,26 @@
+.container{
+    max-width: 1400px;
+    width: 100%;
+}
+a {
+  text-decoration: none;
+}
+main{
+    margin-top: 50px;
+}
+textarea{
+    border: 2px solid black;
+    border-radius: 4px;
+    padding: 0.5rem;
+    min-height: 120px;
+    resize: none; 
+    overflow: hidden;
+    width: 100%;
+    font-family: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    transition: height 0.2s ease;
+}
+textarea:focus{
+    border:2px solid blue;
+}
